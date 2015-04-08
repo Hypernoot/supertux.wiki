@@ -18,8 +18,6 @@ The list is incomplete and is just a rough outline, but it does feature some of 
 ### Code
 * Having slopes that end in a wall produces Tux to jitter:
   - [SuperTux/supertux#14](https://github.com/SuperTux/supertux/issues/14)
-* Fix keyboard remapping in menu/world views:
-  - [Mantis 1052](http://supertux.lethargik.org/bugs/view.php?id=1052)
 * Tux's feet can be seen under the igloo at the end of a level:
   - [SuperTux/supertux#24](https://github.com/SuperTux/supertux/issues/24)
 
