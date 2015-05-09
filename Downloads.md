@@ -15,7 +15,6 @@ Milestone 2 (0.3.x series) is currently in development. The most recent snapshot
 * Windows: [0.3.5a 32-bit](https://github.com/SuperTux/supertux/releases/download/v0.3.5a/supertux-0.3.5a-win32-setup.exe)
 * Windows: [0.3.5a 64-bit](https://github.com/SuperTux/supertux/releases/download/v0.3.5a/supertux-0.3.5a-win64-setup.exe)
 * Source: [.zip](https://github.com/SuperTux/supertux/archive/v0.3.5a.zip)
-
-*Source: [.tar.gz] (https://github.com/SuperTux/supertux/archive/v0.3.5a.tar.gz)
+* Source: [.tar.gz] (https://github.com/SuperTux/supertux/archive/v0.3.5a.tar.gz)
 
 If you paid for SuperTux you have been ripped off! The project is covered by the [GNU GPLv3](https://www.gnu.org/licenses/gpl.html) and completely free.
