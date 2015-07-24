@@ -2,8 +2,7 @@ This page should give an over view about the members of the development team:
 
 If you have developed Supertux and would like your name here, let us know and we will do our best to add you (or add it yourself :p)!
 
-***
-##  Developer  
+##  Developers  
 Real name = Ingo Ruhnke  
 IRC Nick = Grumbel  
 Email = grumbel@gmx.de  
@@ -15,8 +14,6 @@ Past = Designed most graphics for Milestone 1 and around half its levels, also c
 Current = Enemy design and new graphics for Milestone 2, no work on code beside little bug fixing here and there  
 
 ***
-
-## Developer
 Real Name = Matthias Braun  
 IRC Nick = MatzeB  
 Email = mazte@braunis.de  
@@ -28,8 +25,6 @@ Past = Lots of work in the coding section. Designed and created: Collision Detec
 Current = Little bug fixes here and there for Milestone 2. If I find time, then I might look at improving the camera, extending CD for some new features, improving general robustness and bugfixes, and implementing some of the cool features in the Milestone 2 design document.  
 
 ***
-
-## Developer
 Real Name = Marek Moeckel  
 IRC Nick = wansti  
 Email = wansti AT gmx DOT de  
@@ -40,9 +35,7 @@ OS = Debian GNU/Linux
 Past = Lots of Milestone 1 levels; most of the game's soundtrack; very small contributions to code and graphics; quite a few of my game design ideas have found their way into Milestone 2  
 Current = More game music
 
-*** 
-
-## Developer  
+***  
 Real Name = Stephen Groundwater  
 IRC Nick = gwater  
 Email = slacker@gluebox.com  
@@ -53,9 +46,7 @@ OS = Fedora -graphic workstation, Ubuntu -laptop, Gentoo -MAME cabinet
 Past = Milestone 2 forest world graphics including both new and small fixes to existing tiles. General bug testing and reproting.   
 Current = Penny character sprites, new forest world tree and worldmap tiles, tree tubes, revamp of Poison Ivy and possible new work for the ghost tree boss.  
 
-**
-
-## Developer  
+***
 Real Name = Christoph Sommer
 IRC Nick = sommer  
 Email = ask me please  
@@ -68,8 +59,6 @@ Current = Trying to get Milestone 2 out the door.
 
 
 ***
-
-## Developer
 Real Name = Wolfgang Becker  
 IRC Nick = WolfgangB  
 Email = uafr@gmx.de  
@@ -80,8 +69,6 @@ Past = Coding for editor and game, bug fixes, creating levels ...
 Current = Fixing bugs, improvements here and there.  
 
 ***
-
-## Developer
 Real Name = Ondřej (or Ondra) Hošek  
 IRC Nick=Ravu al Hemio  
 Email = ondra.hosek@gmail.com  
@@ -95,7 +82,6 @@ Current = More small bug fixes and features, sometimes updating the documentatio
 
 ***
 
-## Developer
 Real Name=Timothy Goya  
 IRC Nick =tuxdev   
 Email = tuxdev103@gmail.com  
@@ -106,54 +92,44 @@ Past = Some bug fixes, build system maintenance.
 Current = Bugs, TODO items (Also known as Bugs), #include refactoring  
 
 ***
+Real Name = Ryan Flegel  
+IRC Nick = sik0fewl  
+Email = rflegel@gmail.com  
+Abilities = C/C++, Python, PHP, Bash, SDL  
+OS = Gentoo Linux  
+Past = General coding; no areas in particular.  
+Current = Maintaining wiki, etc. Inactive as a programmer.  
 
-{{Developer
-|real=Ryan Flegel
-|nick=sik0fewl
-|email=rflegel@gmail.com
-|abilities=C/C++, Python, PHP, Bash, SDL
-|os=Gentoo Linux
-|past=General coding; no areas in particular.
-|current=Maintaining website, etc. Inactive as a programmer.
-}}
+***
+Real Name = Arvid  
+IRC Nick = AnMaster  
+Email = anmaster AT berlios DOT de  
+Abilities = C#, Bash, XHTML, some PHP  
+OS = Gentoo Linux (x86_64)  
+Past = Level designing/fixing, general coding in editor; no areas in particular.  
+Current = SuperTux-sharp Editor and fixing bugs in levels, also co-maintaining website with sik0fewl.  
 
-----
-<!-- No I don't put out my last name on the web like that really, it is quite uncommon so it would be quite simple to track me down. -->
-{|
-{{Developer
-|real=Arvid
-|nick=AnMaster
-|email=anmaster AT berlios DOT de
-|abilities=C#, Bash, XHTML, some PHP
-|os=Gentoo Linux (x86_64)
-|past=Level designing/fixing, general coding in editor; no areas in particular.
-|current=SuperTux-sharp Editor and fixing bugs in levels, also co-maintaining website with sik0fewl.
-}}
 
-----
-
-{{Developer
-|real=Florian Forster
-|nick=[[User:Octo|octo]] 
-|email=<code>&lt;supertux at octo.it&gt;</code>
-|icq=''none''
-|jabber=<code>&lt;octo at verplant.org&gt;</code>
-|abilities=Programming
-|os=Debian GNU/Linux, Mac OS X
-|past=Only recently joined ''SuperTux'' development (January&nbsp;2010)
-|current=Fixed some bugs, improved wiki
-}}
+***
+Real Name = Florian Forster  
+IRC Nick = Octo   
+Email = supertux at octo.it  
+ICQ = none  
+Jabber = octo at verplant.org  
+Abilities = Programming  
+Os = Debian GNU/Linux, Mac OS X  
+Past = "Only" recently joined SuperTux development (January 2010)  
+Current = Fixed some bugs, improved oldwiki  
+ 
 
 ***
 
-# Developer
-|real=Benjamin Leduc
-|nick=[[User:giby|giby]] 
-|email=<code>&lt;giby(underscore)the(underscore)kid at yahoo dot fr&gt;</code>
-|icq=''I've forgotten''
-|jabber="none"
-|abilities="should I say none?"
-|os=Mageia Linux, Mac OSX 
-|past= Translation maintenance, font design 
-|current= prepare task for Milestone2, SDL2 migration, Wiki cleaning 
-}}
+Real Name = Benjamin Leduc  
+nick = giby*  
+Email = giby(underscore)the(underscore)kid at yahoo dot fr  
+ICQ = "I've forgotten"  
+Jabber = "none"  
+Abilities = programming, translations  
+OS = Mageia Linux, Mac OSX   
+Past= Translation maintenance, font design  
+Current= prepare task for Milestone2, SDL2 migration, Wiki cleaning , Translations   
