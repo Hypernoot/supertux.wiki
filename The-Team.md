@@ -1,19 +1,20 @@
 This page should give an over view about the currently active members of the development team:
 
 
-{{Developer
-|real=Ingo Ruhnke
-|nick=Grumbel 
-|email=grumbel@gmx.de
-|icq=59461927
-|jabber=grumbel@jabber.org
-|abilities=C++, Ruby, Python, Scheme, Lisp, Graphics, Gimp, Blender
-|os=Debian GNU/Linux
-|past=Designed most graphics for Milestone1 and around half its levels, also created the Flexlay editor which was used for Milestone1
-|current=[[Milestone 2 Design Document]], enemy design and new graphics for Milestone2, no work on code beside little bug fixing here and there
-}}
+#
+***
+##  Developer
+Real name = Ingo Ruhnke
+IRC Nick = Grumbel 
+Email = grumbel@gmx.de
+ICQ = 59461927
+Jabber = grumbel@jabber.org
+Abilities = C++, Ruby, Python, Scheme, Lisp, Graphics, Gimp, Blender
+OS = Debian GNU/Linux
+Past = Designed most graphics for Milestone1 and around half its levels, also created the Flexlay editor which was used for Milestone1
+Current = Enemy design and new graphics for Milestone2, no work on code beside little bug fixing here and there
 
-----
+***
 
 {{Developer
 |real=Matthias Braun
@@ -146,9 +147,9 @@ This page should give an over view about the currently active members of the dev
 |current=Fixed some bugs, improved wiki
 }}
 
-----
+***
 
-{{Developer
+# Developer
 |real=Benjamin Leduc
 |nick=[[User:giby|giby]] 
 |email=<code>&lt;giby(underscore)the(underscore)kid at yahoo dot fr&gt;</code>
