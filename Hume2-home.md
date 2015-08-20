@@ -1,10 +1,10 @@
 # Welcome to the Hume2/SuperTux wiki!
-Do you want to be a restaurator?  
-No, really not.  
-And do you know, what is restaurator?  
-No.  
+`Do you want to be a restaurator?`  
+`No, really not.`  
+`And do you know, what is restaurator?`  
+`No.`  
 
-Is sentence nr.2 reasonable?
+`Is sentence nr.2 reasonable?`
 ## Editor upcomming features
 * Object tips
 * Object settings
