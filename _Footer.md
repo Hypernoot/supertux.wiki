@@ -1,0 +1,1 @@
+Whole SuperTux project is covered by GNU General Public Licence. Go to <http://www.gnu.org/licenses/> and find out how you can bypass it.
