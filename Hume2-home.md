@@ -6,6 +6,7 @@
 
 `Is sentence nr.2 reasonable?`
 ## Editor upcomming features
+![Editor::current();](http://i.imgur.com/5uBpVNL.jpg)
 * Object tips
 * Object settings
 * Copy mode
