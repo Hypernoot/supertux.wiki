@@ -53,3 +53,6 @@ Please note that I can make all these changes myself. Don't think that they're j
 * I'm just wonder how is possible that we add still more tiles and we have still only one world.
 * Why are many badguys mr? Does the mr. have any sense, when they are genderless?
 * If someone wants to suggest a world, then he should make it whole first (with some example levels) and then show it to the others. I really hate all those crappy world suggestions and the discussion arround, so this is a possible way how to improve that.
+ * Yes, you can work together with someone on it.
+ * Creating it on your git branch is the best way to show it to the others.
+ * If you can't do it, then please don't suggest any or work together with someone. There's no proper discussion without it.
