@@ -5,7 +5,7 @@
 `No.`  
 
 `Is sentence nr.2 reasonable?`
-## Editor upcomming features
+## Editor Upcomming Features
 ![Editor::current();](http://i.imgur.com/5uBpVNL.jpg)
 * Object tips
 * Object settings
@@ -16,10 +16,10 @@
 * Level settings menu
 * A way to create sectors, levels and levelsets
 
-## Other plans
+## Other Plans
 Please note that I can make all these changes myself. Don't think that they're just suggestions that somebody could do.
 
-### Level tweaks
+### Level Tweaks
 * Forest Island Overhaul
  * Increase level height to 36 tiles in Forest Island
  * Tilemap fixes in Forest Island
@@ -29,18 +29,27 @@ Please note that I can make all these changes myself. Don't think that they're j
  * Increase level height to 36 tiles in Bonus Island 3
  * Add tile background in Bonus Island 3 where neccesary
 
-### Object tweaks
+### Object Tweaks
 * Add rotating platforms
  * A normal rotating platform that rotates with constant speed
  * A rotating bridge that rotates only when pushed
  * A kind of rotating bridge that returns to its current state when Tux jumps off
  * Add Icefloe
  * A rotating hot rod that hurts Tux
+* Add a forest jumpy sprite
 
-### Tileset tweaks
+### Tileset Tweaks
 * Fix ghost forest tiles
  * Will no longer contain holes
  * Add missing tiles
 * Fix snow mountain tiles
  * The top layer will tile better
  * More functional tiles
+
+## Random Ideas
+* Penguins are tetrachromatic, so why do we have trichromatic lighting?  --Jára Cimrman
+* Why do caves have paralactic backgounds? Are the caves big enough?
+* Crap, crap, crap, why the hell do we store all the never used crap?
+* I'm just wonder how is possible that we add still more tiles and we have still only one world.
+* Why are many badguys mr? Does the mr. have any sense, when they are genderless?
+* If someone wants to suggest a world, then he should make it whole first (with some example levels) and then show it to the others. I really hate all those crappy world suggestions and the discussion arround, so this is a possible way how to improve that.
