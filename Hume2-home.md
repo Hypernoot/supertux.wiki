@@ -5,6 +5,13 @@
 `No.`  
 
 `Is sentence nr.2 reasonable?`
+
+## Current state of development
+* I'm now waiting for applying the pull request #118, because many things depend on it.
+* The menu items need virtualization, so I'll work on it while waiting.
+* There won't be as much time as before, so don't except fast changes.
+* Editor development is now paused because of the first two points.
+
 ## Editor Upcomming Features
 ![Editor::current();](http://i.imgur.com/5uBpVNL.jpg)
 * Object tips
@@ -15,6 +22,10 @@
 * A way to edit paths
 * Level settings menu
 * A way to create sectors, levels and levelsets
+
+### Known bugs
+* Editor crashes when loading a level after playing a level.
+** Sector fails to load the player's current state.
 
 ## Other Plans
 Please note that I can make all these changes myself. Don't think that they're just suggestions that somebody could do.
@@ -45,6 +56,12 @@ Please note that I can make all these changes myself. Don't think that they're j
 * Fix snow mountain tiles
  * The top layer will tile better
  * More functional tiles
+* Fix stone brick tiles
+ * Background tiles should have border tiles.
+ * The same with their foreground equivalents.
+* Fix snow paralax tiles
+ * Will contain upper concave tiles.
+ * More decoration for variation.
 
 ## Random Ideas
 * Penguins are tetrachromatic, so why do we have trichromatic lighting?  --Jára Cimrman
@@ -56,3 +73,4 @@ Please note that I can make all these changes myself. Don't think that they're j
  * Yes, you can work together with someone.
  * Creating it on your git branch is the best way to show it to the others.
  * If you can't do it, then please don't suggest any or work together with someone. There's no proper discussion without it.
+* Menu items need virtualization.
