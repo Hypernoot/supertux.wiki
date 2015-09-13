@@ -1,0 +1,23 @@
+# Level design tips by Hume2
+Possible jumps with default gravity. First column is without running, secound is with running.
+* V: Possible
+* ?: Possible, but hard
+* X: Impossible
+
+.
+* ~~ .01 .02 .03 .04 .05 .06 07 08 .09 .10 .11 .12 .13 .14 .15
+* +5 XV|XV|XV|XV|XV|X?|X?|X?|XX|XX|XX|XX|XX|XX|XX
+* +4 VV|VV|VV|VV|XV|XV|XV|XV|XV|X?|XX|XX|XX|XX|XX
+* +3 VV|VV|VV|VV|VV|?V|XV|XV|XV|X?|X?|XX|XX|XX|XX
+* +2 VV|VV|VV|VV|VV|VV|VV|VV|XV|XV|X?|X?|XX|XX|XX
+* +1 VV|VV|VV|VV|VV|VV|VV|VV|?V|XV|XV|X?|XX|XX|XX
+* ..0 VV|VV|VV|VV|VV|VV|VV|VV|VV|XV|XV|XV|X?|XX|XX
+* -1 VV|VV|VV|VV|VV|VV|VV|VV|VV|VV|XV|XV|XV|XX|XX
+* -2 VV|VV|VV|VV|VV|VV|VV|VV|VV|VV|XV|XV|XV|X?|XX
+* -3 VV|VV|VV|VV|VV|VV|VV|VV|VV|VV|VV|XV|XV|XV|XX
+* -4 VV|VV|VV|VV|VV|VV|VV|VV|VV|VV|VV|XV|XV|XV|X?
+* -5 VV|VV|VV|VV|VV|VV|VV|VV|VV|VV|VV|?V|XV|XV|XV
+
+
+## Holes
+When the holes are trough the floor (or a ceiling in an indoor level), it should be filled by the corresponding background tiles.
