@@ -64,6 +64,7 @@ Please note that I can make all these changes myself. Don't think that they're j
  * More decoration for variation.
 * Fix forest hole tiles
  * Will contain concave tiles.
+ * Will contain slopes. (not solid)
 
 ## Random Ideas
 * Penguins are tetrachromatic, so why do we have trichromatic lighting?  --Jára Cimrman
