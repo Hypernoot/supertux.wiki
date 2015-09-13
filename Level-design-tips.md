@@ -19,5 +19,11 @@ Possible jumps with default gravity. First column is without running, secound is
 * -5 VV|VV|VV|VV|VV|VV|VV|VV|VV|VV|VV|?V|XV|XV|XV
 
 
-## Holes
-When the holes are trough the floor (or a ceiling in an indoor level), it should be filled by the corresponding background tiles.
+## Background
+* When the holes are trough the floor (or a ceiling in an indoor level), it should be filled by the corresponding background tiles.
+* Interiours should be filled by background tiles too.
+* Use paralax background tiles when possible.
+ * Or use more background layers at least. The transparent-up.png is your friend.
+
+## Sector properties
+* I advertize to make sectors at least 36 blocks high. A level that scroll upwards and downwards too looks much better.
