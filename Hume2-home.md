@@ -25,7 +25,7 @@
 
 ### Known bugs
 * Editor crashes when loading a level after playing a level.
-** Sector fails to load the player's current state.
+ * Sector fails to load the player's current state.
 
 ## Other Plans
 Please note that I can make all these changes myself. Don't think that they're just suggestions that somebody could do.
