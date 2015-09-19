@@ -1,4 +1,8 @@
 # Level design tips by Hume2
+
+## Things to avoid
+![Things to avoid](http://i.imgur.com/YSjjvRh.png)
+
 Possible jumps with default gravity. First column is without running, secound is with running.
 * V: Possible
 * ?: Possible, but hard
