@@ -1,7 +1,7 @@
 # Level design tips by Hume2
 
 ## Things to avoid
-[Full resultion](http://i.imgur.com/YSjjvRh.png)
+[Full resolution](http://i.imgur.com/YSjjvRh.png)
 ![Things to avoid](http://i.imgur.com/YSjjvRh.png)
 
 Possible jumps with default gravity. First column is without running, secound is with running.
