@@ -8,9 +8,8 @@
 
 ## Current state of development
 * I'm now waiting for applying the pull request #118, because many things depend on it.
-* The menu items need virtualization, so I'll work on it while waiting.
 * There won't be as much time as before, so don't except fast changes.
-* Editor development is now paused because of the first two points.
+* I make miscelaneous menu items for the Editor, because it will need many of them.
 
 ## Editor Upcomming Features
 ![Editor::current();](http://i.imgur.com/5uBpVNL.jpg)
