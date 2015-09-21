@@ -76,4 +76,4 @@ Please note that I can make all these changes myself. Don't think that they're j
  * Yes, you can work together with someone.
  * Creating it on your git branch is the best way to show it to the others.
  * If you can't do it, then please don't suggest any or work together with someone. There's no proper discussion without it.
-* Menu items need virtualization.
+* Night sky is not a cave background.
