@@ -7,7 +7,6 @@
 `Is sentence nr.2 reasonable?`
 
 ## Current state of development
-* I'm now waiting for applying the pull request #118, because many things depend on it.
 * There won't be as much time as before, so don't except fast changes.
 * I make miscelaneous menu items for the Editor, because it will need many of them.
 
