@@ -57,9 +57,7 @@ Please note that I can make all these changes myself. Don't think that they're j
 * Fix stone brick tiles
  * Background tiles should have border tiles.
  * The same with their foreground equivalents.
-* Fix snow paralax tiles
- * Will contain upper concave tiles.
- * More decoration for variation.
+
 * Fix forest hole tiles
  * Will contain concave tiles.
  * Will contain slopes. (not solid)
