@@ -48,9 +48,6 @@ Please note that I can make all these changes myself. Don't think that they're j
 * Add a forest jumpy sprite
 
 ### Tileset Tweaks
-* Fix ghost forest tiles
- * Will no longer contain holes
- * Add missing tiles
 * Fix stone brick tiles
  * Background tiles should have border tiles.
  * The same with their foreground equivalents.
