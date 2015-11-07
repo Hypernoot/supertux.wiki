@@ -67,4 +67,4 @@ Please note that I can make all these changes myself. Don't think that they're j
  * If you can't do it, then please don't suggest any or work together with someone. There's no proper discussion without it.
 * Night sky is not a cave background.
 * Why do we need an extra leveldot for forest island? Isn't the original one universal enough?
-* The level "Three sheets to the wind" should be renamed to "Three leaves to the wind".
+* The IDs of worldmap tiles are messed up properly.
