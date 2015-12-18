@@ -65,6 +65,7 @@ Please note that I can make all these changes myself. Don't think that they're j
  * Yes, you can work together with someone.
  * Creating it on your git branch is the best way to show it to the others.
  * If you can't do it, then please don't suggest any or work together with someone. There's no proper discussion without it.
+ * If you don't know how to make new enemies or something, substitute it with something else and put there a note.
 * Night sky is not a cave background.
 * Why do we need an extra leveldot for forest island? Isn't the original one universal enough?
 * The IDs of worldmap tiles are messed up properly.
