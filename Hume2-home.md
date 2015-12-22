@@ -28,16 +28,6 @@
 ## Other Plans
 Please note that I can make all these changes myself. Don't think that they're just suggestions that somebody could do.
 
-### Level Tweaks
-* Forest Island Overhaul
- * Increase level height to 36 tiles in Forest Island
- * Tilemap fixes in Forest Island
- * Add paralax backgrounds to Forest Island levels
- * Remove dumb levels from Forest island or make them playable at least
-* Bonus Island 3 tweaks
- * Increase level height to 36 tiles in Bonus Island 3
- * Add tile background in Bonus Island 3 where neccesary
-
 ### Object Tweaks
 * Add rotating platforms
  * A normal rotating platform that rotates with constant speed
