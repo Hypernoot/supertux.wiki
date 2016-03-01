@@ -12,14 +12,11 @@
 
 ## Editor Upcomming Features
 ![Editor::current();](http://i.imgur.com/5uBpVNL.jpg)
-* Object tips
-* Object settings
 * Copy mode
-* Visible invisible triggers
-* A way to insert spawnpoints
 * A way to edit paths
 * Level settings menu
 * A way to create sectors, levels and levelsets
+* A way to edit worldmaps?
 
 ### Known bugs
 * Editor crashes when loading a level after playing a level.
