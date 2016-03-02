@@ -9,6 +9,7 @@
 ## Current state of development
 * There won't be as much time as before, so don't except fast changes.
 * I make miscelaneous menu items for the Editor, because it will need many of them.
+* I try to improve the forest island.
 
 ## Editor Upcomming Features
 ![Editor::current();](http://i.imgur.com/5uBpVNL.jpg)
