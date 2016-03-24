@@ -33,3 +33,11 @@ Possible jumps with default gravity. First column is without running, secound is
 
 ## Sector properties
 * I advertize to make sectors at least 36 blocks high. A level that scroll upwards and downwards too looks much better.
+
+difficulty/length | Short | Medium | Long
+----------------- | ----- | ------ | ----
+Easy | Crap! | That was weak. | Boring!
+Medium | Next level! | Fun (?) | Challenge
+Hard | Frusturating | Challenge | Rage quit!
+
+Note: This is not exact. Both the lengths and the difficulties are subjective. Younger players tend to see the levels as longer, older players see the levels as shorter. For newbies the levels are harder, while the same level can be easy for an advanced player. These feelings are also affected by other factors, such as how the level looks like.
