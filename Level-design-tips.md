@@ -4,6 +4,16 @@
 [Full resolution](http://i.imgur.com/YSjjvRh.png)
 ![Things to avoid](http://i.imgur.com/YSjjvRh.png)
 
+Other things to avoid:
+* All tiles should really tile.
+* Use mainly the terrain blocks. Don't build levels mainly of the crappy blocks such as wood, boxes etc..
+* Use floor and celinig where appropriate. The only type of levels those don't have to have neither floor or ceiling are sky levels.
+* Always put solid blocks on solid layers. The only exception where you can use solid blocks on foreground is secret areas.
+* Tilemaps those hide a secret area should be limited to the secret area and shouldn't be all over the sector.
+* Tilemaps those contain just several blocks in a small area should be limited to that area.
+* Get rid of putting large text made of blocks. Put them into info blocks instead.
+
+## Holes
 Possible jumps with default gravity. First column is without running, secound is with running.
 * V: Possible
 * ?: Possible, but hard
