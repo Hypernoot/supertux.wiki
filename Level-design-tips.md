@@ -9,9 +9,8 @@ Possible jumps with default gravity. First column is without running, secound is
 * ?: Possible, but hard
 * X: Impossible
 
-
-    |   1 |   2 |   3 |   4 |   5 |   6 |   7 |   8 |   9 |  10 |  11 |  12 |  13 |  14 |  15
---- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
+height/width |   1 |   2 |   3 |   4 |   5 |   6 |   7 |   8 |   9 |  10 |  11 |  12 |  13 |  14 |  15
+------------ | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
 +5 | XV | XV | XV | XV | XV | X? | X? | X? | XX | XX | XX | XX | XX | XX | XX
 +4 | VV | VV | VV | VV | XV | XV | XV | XV | XV | X? | XX | XX | XX | XX | XX
 +3 | VV | VV | VV | VV | VV | ?V | XV | XV | XV | X? | X? | XX | XX | XX | XX
