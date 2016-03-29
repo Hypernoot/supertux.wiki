@@ -15,8 +15,7 @@
 ![Editor::current();](http://i.imgur.com/5uBpVNL.jpg)
 * Copy mode
 * A way to edit paths
-* Level settings menu
-* A way to create sectors, levels and levelsets
+* Something to change width and height to area objects
 * A way to edit worldmaps?
 
 ### Known bugs
