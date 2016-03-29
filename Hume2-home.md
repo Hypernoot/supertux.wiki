@@ -16,6 +16,8 @@
 * Copy mode
 * A way to edit paths
 * Something to change width and height to area objects
+* Tile selections
+* The scrolling is currently teddious, needs an overhaul.
 * A way to edit worldmaps?
 
 ### Known bugs
