@@ -12,17 +12,13 @@
 * I try to improve the forest island.
 
 ## Editor Upcomming Features
-![Editor::current();](http://i.imgur.com/5uBpVNL.jpg)
+![Editor::current();](http://i.imgur.com/LaOQxVj.jpg)
 * Copy mode
-* A way to edit paths
-* Something to change width and height to area objects
-* Tile selections
-* The scrolling is currently teddious, needs an overhaul.
 * A way to edit worldmaps?
+* Isn't that all?
 
 ### Known bugs
-* SuperTux registers only left clicks, so right clicks nor middle clicks work.
- * Ctrl+left clicks are used instead.
+* Resizers don't despawn when the area object is deleted. Actually, the Mono editor does the same, so it's not critical at all.
 
 ## Other Plans
 Please note that I can make all these changes myself. Don't think that they're just suggestions that somebody could do.
