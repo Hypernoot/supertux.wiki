@@ -7,9 +7,9 @@
 `Is sentence nr.2 reasonable?`
 
 ## Current state of development
-* There won't be as much time as before, so don't except fast changes.
-* I make miscelaneous menu items for the Editor, because it will need many of them.
-* I try to improve the forest island.
+* I just have to make the file menus for choosing sprites.
+* I'm not sure whether we need the copy mode, but would be handy.
+* It's not the right time to do anything with the world 2 yet.
 
 ## Editor Upcomming Features
 ![Editor::current();](http://i.imgur.com/LaOQxVj.jpg)
