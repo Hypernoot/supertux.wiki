@@ -13,9 +13,10 @@
 
 ## Editor Upcomming Features
 ![Editor::current();](http://i.imgur.com/LaOQxVj.jpg)
-* Copy mode
-* A way to edit worldmaps?
-* Isn't that all?
+* Fix stuff
+* Fix stuff
+* Fix stuff
+* And that's all.
 
 ### Known bugs
 * Resizers don't despawn when the area object is deleted. Actually, the Mono editor does the same, so it's not critical at all.
