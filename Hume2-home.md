@@ -58,3 +58,4 @@ Please note that I can make all these changes myself. Don't think that they're j
 * You eat a flower and a hat appears on your head. That makes very sense.
 * The keys are a good idea. The letters on the keys those are a word after are put together... but what about more letters to create more words?
 * The nightsky background: The reason why we can see clouds like this is just the perspevctive. We observe them like this when they are about 45 degrees above the horizont. However, in SuperTux, the coulds appear to be bellow the horizont, so they should be upside down.  --Jára Cimrman
+* ![Nahrungsergänzungsmittel](http://i.imgur.com/e3XoZxv.png)
